@@ -8,7 +8,7 @@ My interests span orbit determination, GNSS, satellite geodesy, attitude dynamic
 
 **Estimation**: [LiouvilleMixtures.jl](https://github.com/OrbitAR7/LiouvilleMixtures.jl) · [EstimationToolkit.jl](https://github.com/OrbitAR7/EstimationToolkit.jl) · [mars-density-estimation](https://github.com/OrbitAR7/mars-density-estimation) · [eaf-explained](https://github.com/OrbitAR7/eaf-explained) · [attitude-triad-quest-mekf](https://github.com/OrbitAR7/attitude-triad-quest-mekf)
 
-**Astrodynamics & simulation**: [HaloKeeping.jl](https://github.com/OrbitAR7/HaloKeeping.jl) · [orbital-mechanics-jl](https://github.com/OrbitAR7/orbital-mechanics-jl) · [terrasar-x-tube-control](https://github.com/OrbitAR7/terrasar-x-tube-control) · [tle-sgp4-cpp](https://github.com/OrbitAR7/tle-sgp4-cpp) · [orbit-propagator-cpp](https://github.com/OrbitAR7/orbit-propagator-cpp) · [basilisk-link-budget](https://github.com/OrbitAR7/basilisk-link-budget)
+**Astrodynamics & simulation**: [HaloKeeping.jl](https://github.com/OrbitAR7/HaloKeeping.jl) · [leo-capacity-uq](https://github.com/OrbitAR7/leo-capacity-uq) · [orbital-mechanics-jl](https://github.com/OrbitAR7/orbital-mechanics-jl) · [terrasar-x-tube-control](https://github.com/OrbitAR7/terrasar-x-tube-control) · [tle-sgp4-cpp](https://github.com/OrbitAR7/tle-sgp4-cpp) · [orbit-propagator-cpp](https://github.com/OrbitAR7/orbit-propagator-cpp) · [basilisk-link-budget](https://github.com/OrbitAR7/basilisk-link-budget)
 
 **Geodesy**: [gibbs-phenomenon-visualizer](https://github.com/OrbitAR7/gibbs-phenomenon-visualizer)
 
